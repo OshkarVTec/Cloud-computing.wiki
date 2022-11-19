@@ -8,6 +8,12 @@ The runtimes for each script are shown here.
 * 100 threads - 0.024582 seconds
 * 150 threads - 0.019614 seconds
 ### VIRTUAL MACHINE
+* 15 threads - 0.094999 seconds
+* 20 threads - 0.092177 seconds
+* 35 threads - 0.093991 seconds
+* 50 threads - 0.085493 seconds
+* 100 threads - 0.088489 seconds
+* 150 threads - 0.242382 seconds
 # Act 1.2
 ### LAPTOP
 0.005232 seconds
