@@ -12,12 +12,14 @@ The runtimes for each script are shown here.
 ### LAPTOP
 0.005232 seconds
 ### VIRTUAL MACHINE
+0.003499 seconds
 # Act 2.1
 ### LAPTOP
 0.778815 seconds
 ### VIRTUAL MACHINE
-
+1.609379 seconds
 # Act 2.2
 ### LAPTOP
 427.956100 seconds
 ### VIRTUAL MACHINE
+1449.791826 seconds
