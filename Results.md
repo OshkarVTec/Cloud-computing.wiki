@@ -1,12 +1,12 @@
 The runtimes for each script are shown here.
 # Act 1.1
 ### LAPTOP
-15 threads - 0.158354 seconds
-20 threads - 0.067711 seconds
-35 threads - 0.058535 seconds
-50 threads - 0.044578 seconds
-100 threads - 0.024582 seconds
-150 threads - 0.019614 seconds
+* 15 threads - 0.158354 seconds
+* 20 threads - 0.067711 seconds
+* 35 threads - 0.058535 seconds
+* 50 threads - 0.044578 seconds
+* 100 threads - 0.024582 seconds
+* 150 threads - 0.019614 seconds
 ### VIRTUAL MACHINE
 # Act 1.2
 ### LAPTOP
