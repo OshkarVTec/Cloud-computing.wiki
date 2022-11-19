@@ -1,0 +1,1 @@
+Welcome to the Cloud-computing wiki! This repository is used to share files with a cloud computing virtual machine. The scripts contained in the files were executed on a Ubuntu laptop and the Ubuntu virtual machine to compare its runtimes.
